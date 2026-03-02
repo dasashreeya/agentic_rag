@@ -1,0 +1,8 @@
+streamlit
+langgraph
+langchain-openai
+langchain-community
+tavily-python
+supabase
+python-dotenv
+pydantic
