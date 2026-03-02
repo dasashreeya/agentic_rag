@@ -27,6 +27,9 @@ An autonomous, self-correcting Retrieval-Augmented Generation (RAG) system. This
 3.  **Grader (The Critical Node):** Evaluates the retrieved context against the original prompt using strict binary classification. Routes back to the Planner if the context is insufficient.
 4.  **Synthesizer:** Drafts a final, hallucination-free response grounded strictly in the validated context.
 
+   <img width="3479" height="4805" alt="image" src="https://github.com/user-attachments/assets/27a21823-59da-40c2-a76a-6a25cb63d83c" />
+
+
 ## 🚀 Local Setup & Installation
 
 **1. Clone the repository and navigate to the directory:**
@@ -80,3 +83,4 @@ streamlit run app.py
 **Query Decomposition:** Upgrade the Planner node to decompose complex, multi-part questions into parallel search tasks.
 
 **Multi-Agent Consensus:** Introduce a secondary fact-checking node to cross-reference multiple domains for highly sensitive queries.
+
